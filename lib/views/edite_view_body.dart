@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:notes_app/widgets/custom_app_bar.dart';
+import 'package:notes_app/widgets/custom_text_filed.dart';
 
 class EditeViewBody extends StatelessWidget {
   const EditeViewBody({super.key});
@@ -16,6 +17,16 @@ class EditeViewBody extends StatelessWidget {
           CustomAppBar(
             title: 'Edit Note',
             icon: Icons.check,
+          ),
+           SizedBox(
+            height: 50,
+          ),
+          CustomTextFiled(hint: 'Title'),
+           SizedBox(
+            height: 25,
+          ),
+          CustomTextFiled(hint: 'Content',
+          maxLines: 5,
           )
         ],
       ),
